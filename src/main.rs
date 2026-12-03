@@ -1,6 +1,7 @@
 mod day;
 mod y24;
 mod y25;
+mod y26;
 
 use std::process::exit;
 
@@ -59,6 +60,8 @@ fn get_day(year: u8, day: u8) -> Result<Box<dyn Day>, String> {
         (25, 7) => Ok(Box::new(y25::day7::Day7 {})),
         (25, 8) => Ok(Box::new(y25::day8::Day8 {})),
         (25, 9) => Ok(Box::new(y25::day9::Day9 {})),
+
+        (26, 1) => Ok(Box::new(y26::day1::Day1 {})),
 
         _ => Err("Invalid year/day provided".to_owned())
     }

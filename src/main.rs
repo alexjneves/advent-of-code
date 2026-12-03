@@ -62,6 +62,7 @@ fn get_day(year: u8, day: u8) -> Result<Box<dyn Day>, String> {
         (25, 9) => Ok(Box::new(y25::day9::Day9 {})),
 
         (26, 1) => Ok(Box::new(y26::day1::Day1 {})),
+        (26, 2) => Ok(Box::new(y26::day2::Day2 {})),
 
         _ => Err("Invalid year/day provided".to_owned())
     }
